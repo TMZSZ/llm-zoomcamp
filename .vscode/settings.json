@@ -1,0 +1,23 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/.venv/Scripts/python.exe",
+  "python-envs.pythonProjects": [
+    {
+      "path": "01-agentic-rag/code",
+      "envManager": "ms-python.python:venv",
+      "packageManager": "ms-python.python:pip"
+    },
+    {
+      "path": "04-evaluation/code",
+      "envManager": "ms-python.python:venv"
+    },
+    {
+      "path": "05-monitoring/code",
+      "envManager": "ms-python.python:venv"
+    },
+    {
+      "path": ".",
+      "envManager": "ms-python.python:venv",
+      "packageManager": "ms-python.python:pip"
+    }
+  ]
+}
